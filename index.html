@@ -14,18 +14,66 @@
   <meta property="og:title" content="유중열 강사 공식 홈페이지 | 생체리듬 기반 통합 웰니스">
   <meta property="og:description" content="흐트러진 생체리듬에 조화를, 삶에 아름다운 설렘을. 유중열 강사의 강사 소개, 생체리듬·통합 웰니스 강의 분야와 교육과정을 안내합니다.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/yoojoongyeol-hero.webp">
+  <meta property="og:image" content="https://raw.githubusercontent.com/danam0324/nowhere/refs/heads/main/image/1797390074473.png">
   <meta property="og:image:alt" content="유중열 생체리듬 기반 통합 웰니스 교육 전문가 프로필 사진">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="유중열 강사 공식 홈페이지 | 생체리듬 기반 통합 웰니스">
   <meta name="twitter:description" content="다남건강연구소 소장 유중열 강사의 프로필과 강의 분야, 통합 웰니스 교육과정을 소개합니다.">
-  <meta name="twitter:image" content="assets/yoojoongyeol-hero.webp">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/danam0324/nowhere/refs/heads/main/image/1797390074473.png">
   <title>유중열 강사 공식 홈페이지 | 생체리듬·통합 웰니스·시니어 건강교육</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- PREMIUM INSTRUCTOR PORTRAIT: index.html 단독 적용 -->
+  <style>
+    .hero .hero-visual {
+      position: relative; display: flex; align-items: center; justify-content: center;
+      isolation: isolate; padding: 35px 20px 45px;
+    }
+    .hero .hero-visual::before {
+      content: ""; position: absolute; width: 85%; aspect-ratio: 1; border-radius: 50%;
+      background: radial-gradient(circle, rgba(194,166,105,.20) 0%, rgba(194,166,105,.09) 42%, transparent 72%);
+      filter: blur(22px); z-index: -1;
+    }
+    .hero .hero-visual .premium-portrait {
+      position: relative; width: min(100%, 420px); aspect-ratio: 4 / 5; padding: 8px;
+      border-radius: 220px 220px 24px 24px;
+      background: linear-gradient(145deg, #e9d8ad 0%, #a98a50 24%, #f5e9c9 48%, #b99b61 75%, #e8d7ad 100%);
+      box-shadow: 0 28px 65px rgba(15,39,27,.23), 0 10px 25px rgba(15,39,27,.12), 0 0 0 1px rgba(255,255,255,.45);
+      overflow: hidden; transition: transform .5s ease, box-shadow .5s ease;
+    }
+    .hero .hero-visual .portrait-inner {
+      position: relative; width: 100%; height: 100%; overflow: hidden;
+      border-radius: 214px 214px 18px 18px; background: #e8e5dc;
+    }
+    .hero .hero-visual .premium-portrait img {
+      display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%;
+      border-radius: inherit; transform: scale(1.015); transition: transform .7s ease;
+    }
+    .hero .hero-visual .portrait-highlight {
+      position: absolute; inset: 9px; border-radius: 212px 212px 16px 16px;
+      border: 1px solid rgba(255,255,255,.42); pointer-events: none;
+    }
+    .hero .hero-visual .rainbow-arc { z-index: -1; pointer-events: none; }
+    @media (hover: hover) {
+      .hero .hero-visual .premium-portrait:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 35px 75px rgba(15,39,27,.27), 0 12px 30px rgba(15,39,27,.15);
+      }
+      .hero .hero-visual .premium-portrait:hover img { transform: scale(1.045); }
+    }
+    @media (max-width: 1024px) { .hero .hero-visual .premium-portrait { width: min(100%, 360px); } }
+    @media (max-width: 768px) {
+      .hero .hero-visual { padding: 25px 15px 35px; }
+      .hero .hero-visual .premium-portrait { width: min(78%, 310px); border-radius: 170px 170px 20px 20px; padding: 6px; }
+      .hero .hero-visual .portrait-inner { border-radius: 164px 164px 15px 15px; }
+      .hero .hero-visual .portrait-highlight { inset: 7px; border-radius: 163px 163px 13px 13px; }
+    }
+    @media (max-width: 480px) { .hero .hero-visual .premium-portrait { width: min(82%, 275px); } }
+  </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,7 +85,7 @@
         "alternateName": "Yoo Joongyeol",
         "jobTitle": "생체리듬 기반 통합 웰니스 교육 전문가",
         "description": "대체의학을 기반으로 생체리듬과 신체·마음의 통합적 건강을 연구하고 교육하는 강사. 다남건강연구소 소장.",
-        "image": "assets/yoojoongyeol-hero.webp",
+        "image": "https://raw.githubusercontent.com/danam0324/nowhere/refs/heads/main/image/1797390074473.png",
         "worksFor": {"@id": "#danam-health-institute"},
         "knowsAbout": [
           "생체리듬과 생활습관 관리", "뇌피로 이해와 휴식·수면 건강교육",
@@ -150,8 +198,16 @@
           <div class="hero-affiliation"><span class="affiliation-line"></span> 다남건강연구소</div>
         </div>
         <div class="hero-visual reveal">
-          <div class="portrait-frame">
-            <img src="https://raw.githubusercontent.com/danam0324/nowhere/refs/heads/main/image/1797390074473.png" alt="유중열 강사 프로필 사진. 검은 중절모와 정장을 착용한 상반신 인물 사진">
+          <div class="portrait-frame premium-portrait">
+            <div class="portrait-inner">
+              <img
+                src="https://raw.githubusercontent.com/danam0324/nowhere/refs/heads/main/image/1797390074473.png"
+                alt="유중열 강사 프로필 사진. 검은 중절모와 정장을 착용한 상반신 인물 사진"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async">
+            </div>
+            <span class="portrait-highlight" aria-hidden="true"></span>
           </div>
           <div class="rainbow-arc" aria-hidden="true"></div>
         </div>
