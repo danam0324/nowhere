@@ -95,9 +95,12 @@
     sections.forEach(section => sectionObserver.observe(section));
   }
 
-  // Current year and monthly label (the featured course content is editable in index.html)
+  // Current year and Korea-local monthly label (course dates remain subject to institution confirmation)
   const yearNode = document.getElementById("year");
-  if (yearNode) yearNode.textContent = new Date().getFullYear();
+  const monthLabel = document.getElementById("month-label");
+  const kstNow = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Seoul" }));
+  if (yearNode) yearNode.textContent = new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Seoul" }).format(new Date());
+  if (monthLabel) monthLabel.textContent = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "2-digit", timeZone: "Asia/Seoul" }).format(new Date()).replace(". ", ".").replace(/\.$/, "");
 
   // Front-end inquiry validation. Connect a real email/backend before publishing.
   if (contactForm) {

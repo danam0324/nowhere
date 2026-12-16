@@ -1,0 +1,36 @@
+# Search engine crawlers
+User-agent: *
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# Allow Gemini app / Vertex AI grounding and model use (separate from Google Search crawling)
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI: allow ChatGPT search indexing; opt out of foundation-model training crawl
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic: allow Claude search and user-requested retrieval; opt out of training crawl
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+# Perplexity search crawler
+User-agent: PerplexityBot
+Allow: /
+
+# Add a Sitemap: https://YOUR-DOMAIN/sitemap.xml line after the final domain is selected.
